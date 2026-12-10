@@ -19,7 +19,7 @@ Some of the larger temples and shrines littered throughout Tokyo are simply too 
 
 ![](/assets/images/07f44-image-asset.jpeg)
 
-Anyway, these shots make up the rest of my shots from Sunday, with the first set (mostly macro) shown in my [previous post](http://www.martinirwinphotography.com/myblog/2014/5/12/by-any-other-name). 
+Anyway, these shots make up the rest of my shots from Sunday, with the first set (mostly macro) shown in my [previous post]({% post_url 2014-5-12-by-any-other-name %}). 
 
 With Spring now in full swing, flowers are springing up everywhere. Our favourites tend to be somewhat _unkempt\*,_ and wild. Though order and structure can be impressive, there's little more impressive to me than the sheer indifference of nature to humanity's constant intervention.
 

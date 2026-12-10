@@ -42,7 +42,7 @@ This isn't a scientific test by any interpretation, but one thing is clear - the
 
 ![20140105-DSC08643.jpg](/assets/images/19258-20140105-dsc08643.jpg)
 
-Incidentally, you may (or more likely, may not) have noticed a change to the homepage of this site. I hope you like it! I've also changed the "[reviews and gear](http://www.martinirwinphotography.com/reviewsandgear/)"  section, listing my ramblings in reverse chronological order.
+Incidentally, you may (or more likely, may not) have noticed a change to the homepage of this site. I hope you like it! I've also changed the "[reviews and gear](/reviews/)"  section, listing my ramblings in reverse chronological order.
 
 ![20140105-DSC08642.jpg](/assets/images/c7cf9-20140105-dsc08642.jpg)
 

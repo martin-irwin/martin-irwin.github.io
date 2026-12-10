@@ -28,6 +28,6 @@ This set of shots was taken whilst wandering around the residential backstreets 
 
 For Part 1, my weapon of choice was the Sony A7r, mounted with the Voigtländer Nokton Classic 35mm F1.4.
 
-I'm somewhat familiar with the 35mm focal length, due in part to using an [RX1](http://http://www.martinirwinphotography.com/reviews/2014/3/29/rx1-review) as my main camera for a considerable time. I have found the 35mm focal length to be something of a natural fit for me. It allows enough width, yet details are only a step or two away. I've still got a lot to learn, though.
+I'm somewhat familiar with the 35mm focal length, due in part to using an [RX1]({% post_url 2014-03-29-rx1-review %}) as my main camera for a considerable time. I have found the 35mm focal length to be something of a natural fit for me. It allows enough width, yet details are only a step or two away. I've still got a lot to learn, though.
 
 _In Part 2, I'll present images from the A7R with a slightly narrower field of view..._

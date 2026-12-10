@@ -25,7 +25,7 @@ At the moment, we're busy looking for somewhere to live. This is not an easy gam
 
 ![](/assets/images/4d576-image-asset.jpeg)
 
-This is around the time of year we would normally head to Ome just west of Tokyo ([exactly to the day, in fact](http://www.martinirwinphotography.com/myblog/2013/03/10/quality-not-quantity)), and be disappointed in the lack of plum blossoms during the "plum blossom festival". I don't even look for plum or cherry blossoms in the UK, as they're so rare to find. Luckily, Charlotte has something of a sixth sense for them, and regularly locates blossoms. Looking through the lens, I could have been back in Tokyo...
+This is around the time of year we would normally head to Ome just west of Tokyo ([exactly to the day, in fact]({% post_url 2013-03-10-quality-not-quantity %})), and be disappointed in the lack of plum blossoms during the "plum blossom festival". I don't even look for plum or cherry blossoms in the UK, as they're so rare to find. Luckily, Charlotte has something of a sixth sense for them, and regularly locates blossoms. Looking through the lens, I could have been back in Tokyo...
 
 ![](/assets/images/5b837-image-asset.jpeg)
 

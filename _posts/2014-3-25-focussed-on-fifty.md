@@ -13,7 +13,7 @@ tags:
 
 ![](/assets/images/23025-image-asset.jpeg)
 
-Our journey to _[Hamarikyu Gardens](http://www.martinirwinphotography.com/myblog/hama-rikyu-onshi-teien),_ via _[Ginza](http://www.martinirwinphotography.com/myblog/a-glimpse-of-ginza),_ started much farther north in _Kudanshita__._ We walked around the Eastern-wing of the Emperor's Palace, past all of the tourists and joggers, looking for something different.
+Our journey to _Hamarikyu Gardens,_ via _Ginza,_ started much farther north in _Kudanshita__._ We walked around the Eastern-wing of the Emperor's Palace, past all of the tourists and joggers, looking for something different.
 
 Of course, it didn't take long. We're in Tokyo after all. 
 

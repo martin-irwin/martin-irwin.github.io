@@ -14,7 +14,7 @@ tags:
 
 ![20130903-DSC07270-Edit-Okinawa-Honto.jpg](/assets/images/7bc2d-20130903-dsc07270-edit-okinawa-honto.jpg)
 
-I've been to _Okinawa Honto_ (main island) around 7 times now, and manage discover something new and interesting with each visit. My last visit to Okinawa was in [March of this year](http://www.martinirwinphotography.com/myblog/2013/03/04/typhoon-visit), but as I was there on a tight work schedule I didn't have time for sightseeing. In 2011 we both went to Okinawa for our first summer holiday since leaving Europe, and we had an amazing time. Last year, we had a blast in [Thailand](http://www.martinirwinphotography.com/myblog/2012/11/06/tuk-tuk), but this year we decided to explore a little more of Okinawa whilst it's so close, as it's rather difficult to access from Europe.
+I've been to _Okinawa Honto_ (main island) around 7 times now, and manage discover something new and interesting with each visit. My last visit to Okinawa was in [March of this year]({% post_url 2013-03-04-typhoon-visit %}), but as I was there on a tight work schedule I didn't have time for sightseeing. In 2011 we both went to Okinawa for our first summer holiday since leaving Europe, and we had an amazing time. Last year, we had a blast in [Thailand]({% post_url 2012-11-06-tuk-tuk %}), but this year we decided to explore a little more of Okinawa whilst it's so close, as it's rather difficult to access from Europe.
 
 We planned to spend the entirety of our holiday on the main island, as there is still much to explore, and resorts in the more secluded islands can be rather expensive. Thanks to my friend _Sho_, we managed to rent a hire-car for around 30% of the price quoted directly from Nissan, which freed up a big part of the budget.
 

@@ -26,7 +26,7 @@ Anyway, enough ranting. I already feel like [Victor Meldrew](http://en.wikipedia
 
 Where was I? Oh yes, it's hard to avoid the noise and the blue sheets, but it is possible.
 
-In terms of cameras, all of the shots in this post (with the exception of the builders outside our window) were taken with the A7r. Though I'm enjoying my time with the A7r immensely, there's not the same relaxation that comes in using a one-lens camera system. I've written about this in more detail, in my [**_A7r vs RX1_**](http://www.martinirwinphotography.com/reviews/a7r-vs-rx1) article. 
+In terms of cameras, all of the shots in this post (with the exception of the builders outside our window) were taken with the A7r. Though I'm enjoying my time with the A7r immensely, there's not the same relaxation that comes in using a one-lens camera system. I've written about this in more detail, in my [**_A7r vs RX1_**]({% post_url 2014-04-13-a7r-vs-rx1 %}) article. 
 
 I'm not sure that I would flat-out recommend either camera to anyone wanting to get a new camera, unless I was fully aware of their intentions and capabilities. For instance, if you want to take photos of your kids, or dogs, then I would not recommend the RX1. I may recommend the A7(R) cameras, but probably only with a lens or two from the alpha-lens mount series, which would allow faster autofocus.
 

@@ -25,7 +25,7 @@ View fullsize
 
 It's a very British thing, to talk about the weather. I suppose it's because it's polite conversation that one can have with a complete stranger, and each day is different to the last.
 
-Changing tack, I have still got a fair few photos taken over the last few weeks to show on the blog. I hope that they're interesting/entertaining, as it would be easy to dump them into a folder and be done with it, but I feel like drip-feeding them to the blog over the next couple of weeks. I have little time to take photos at the moment, and so gear is at the very bottom of my list of priorities. Having said that, [**I do now have a couple of things for sale**](http://www.martinirwinphotography.com/gear-for-sale/). If you know anyone interested in these lenses, please do let me know!
+Changing tack, I have still got a fair few photos taken over the last few weeks to show on the blog. I hope that they're interesting/entertaining, as it would be easy to dump them into a folder and be done with it, but I feel like drip-feeding them to the blog over the next couple of weeks. I have little time to take photos at the moment, and so gear is at the very bottom of my list of priorities. Having said that, **I do now have a couple of things for sale**. If you know anyone interested in these lenses, please do let me know!
 
 View fullsize
 

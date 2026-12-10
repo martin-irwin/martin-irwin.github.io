@@ -19,7 +19,7 @@ The above picture shows the image of [Tengu](http://en.wikipedia.org/wiki/Tengu
 
 > Tengu (天狗, "heavenly dog") are a type of legendary creature found in Japanese folk religion and are also considered a type of Shinto god (kami) or yōkai (supernatural beings)). Although they take their name from a dog-like Chinese demon (Tiangou), the tengu were originally thought to take the forms of birds of prey, and they are traditionally depicted with both human and avian characteristics. The earliest tengu were pictured with beaks, but this feature has often been humanized as an unnaturally long nose, which today is widely considered the tengu's defining characteristic in the popular imagination.
 
-I last visited Takao in [October last year](http://www.martinirwinphotography.com/myblog/2012/10/01/mt-takao/), when the weather was much cooler and the long-range visibility significantly better. However, the late afternoon sunlight broke through the trees and lit our way in a very pleasing manner.
+I last visited Takao in [October last year]({% post_url 2012-10-01-mt-takao %}), when the weather was much cooler and the long-range visibility significantly better. However, the late afternoon sunlight broke through the trees and lit our way in a very pleasing manner.
 
 ![20130712-DSC06015.jpg](/assets/images/251bb-20130712-dsc06015.jpg)
 

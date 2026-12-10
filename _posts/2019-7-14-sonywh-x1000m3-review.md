@@ -17,7 +17,7 @@ As more mobile devices lose their 3.5mm headphone ports, wireless audio is here 
 
 I’ve always preferred over-the ear headphones for one main reason—bass response. They also look like you’re a bit more serious than walking around with AirPods, but that’s more of a fashion statement than an audio-based observation.
 
-My [MDR-1R](http://www.martinirwinphotography.com/reviews/2013/6/1/sony-mdr-1r-review) headphones are still going strong. I am actually using them at this very moment, watching the Wimbledon final on my iPad (and writing this in the Notes app, using iPadOS Beta 2, for those wondering). They’re a great headphone, but are not ideal on a flight or train journey, as the closed back casing does little to properly isolate. That’s fine, they’re not designed for that usage. I also use them for playing on my PS4, though annoyingly, Sony don’t allow the in-line mic to be used. Urgh.
+My [MDR-1R]({% post_url 2013-6-1-sony-mdr-1r-review %}) headphones are still going strong. I am actually using them at this very moment, watching the Wimbledon final on my iPad (and writing this in the Notes app, using iPadOS Beta 2, for those wondering). They’re a great headphone, but are not ideal on a flight or train journey, as the closed back casing does little to properly isolate. That’s fine, they’re not designed for that usage. I also use them for playing on my PS4, though annoyingly, Sony don’t allow the in-line mic to be used. Urgh.
 
 ![img_20190714_174544.jpeg](/assets/images/eb3be-img_20190714_174544.jpeg)
 

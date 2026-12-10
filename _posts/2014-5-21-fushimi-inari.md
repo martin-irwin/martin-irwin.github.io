@@ -12,7 +12,7 @@ tags:
 
 If you were to think of "Japan", there's a high chance that you'd conjure up images of "red gates" in mountains, after you've thought about sushi, cartoon characters, neon lights, underwear vending machines, men in suits, business cards, bowing, sumo, blowfish... you get the idea. The red gates are in there somewhere.
 
-These are the famous red gates of Fushimi Inari Taisha (伏見稲荷大社); the head shrine of Inari. [As we know](http://www.martinirwinphotography.com/myblog/2014/5/14/stumbled-upon), these _Torii_ gates mean _Shinto_.
+These are the famous red gates of Fushimi Inari Taisha (伏見稲荷大社); the head shrine of Inari. [As we know]({% post_url 2014-5-14-stumbled-upon %}), these _Torii_ gates mean _Shinto_.
 
 ![](/assets/images/58995-image-asset.jpeg)
 

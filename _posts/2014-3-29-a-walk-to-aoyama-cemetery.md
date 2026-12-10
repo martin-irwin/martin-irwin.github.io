@@ -28,8 +28,8 @@ Only three days ago, we were told that Tokyo was at "10% of full bloom". We gues
 
 ![](/assets/images/02839-image-asset.jpeg)
 
-We walked around the very peaceful grounds, until sunset. There were just a few others, either passing through, or taking photos. The atmosphere was almost the complete opposite of the [scenes in other areas](http://www.martinirwinphotography.com/myblog/2013/03/25/sakura-on-the-meguro-river).
+We walked around the very peaceful grounds, until sunset. There were just a few others, either passing through, or taking photos. The atmosphere was almost the complete opposite of the [scenes in other areas]({% post_url 2013-03-25-sakura-on-the-meguro-river %}).
 
-In other news, I've just published my [RX1 review](http://www.martinirwinphotography.com/reviews/2014/3/29/rx1-review), which contains some previously unseen images - oh how exciting!
+In other news, I've just published my [RX1 review]({% post_url 2014-03-29-rx1-review %}), which contains some previously unseen images - oh how exciting!
 
 Tomorrow looks like a complete wash-out, but I'm hoping there are no strong winds. The trees will love the rain, but I'll be sad if they're stripped of the beautiful blossoms prematurely. Fingers crossed!

@@ -16,9 +16,9 @@ tags:
 
 # Day 4 - Air Quality
 
-I took a late-night flight back from [Dalian](http://www.martinirwinphotography.com/myblog/china-day3-dalian) to Beijing, landing in the smog sometime before midnight. The forecast for today was for bright sunshine and a high of 37°C, so I was curious as to how Beijing would look. In short, visibility today has been great.
+I took a late-night flight back from Dalian to Beijing, landing in the smog sometime before midnight. The forecast for today was for bright sunshine and a high of 37°C, so I was curious as to how Beijing would look. In short, visibility today has been great.
 
-Compared to [when I arrived](http://www.martinirwinphotography.com/myblog/2013/6/24/make-haze-while-the-sun-shines), the visibility today is fantastic. The scorching-hot sun casts strong shadows, and people gather under the trees and bridges for shelter. So, conditions are favourable. The weather looks good. We don't have visual evidence of heavy pollution though there are still many old cars, and many factories surrounding Beijing.
+Compared to [when I arrived]({% post_url 2013-6-24-make-haze-while-the-sun-shines %}), the visibility today is fantastic. The scorching-hot sun casts strong shadows, and people gather under the trees and bridges for shelter. So, conditions are favourable. The weather looks good. We don't have visual evidence of heavy pollution though there are still many old cars, and many factories surrounding Beijing.
 
 The visual side of the pollution story is not the only concern for cities. High levels of NOx and volatile organic compounds (VOC) combined with the strong shortwave (UV) sunlight, create ozone. The ozone layer protects us from harmful UV-B rays from the Sun, but that's at high altitudes. Down in the city-streets, ozone does little by the way of protection. Instead, ozone causes severe respiratory problems. Breathing ozone can trigger a variety of health problems including chest pain, coughing, throat irritation, and congestion. It can worsen bronchitis, emphysema, and asthma. “Bad” ozone also can reduce lung function and inflame the linings of the lungs. Repeated exposure may permanently scar lung tissue. 
 

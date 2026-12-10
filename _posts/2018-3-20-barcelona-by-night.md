@@ -14,7 +14,7 @@ tags:
 
 ![IMG_3258.JPG](/assets/images/0e01a-img_3258.jpg)
 
-To compliment the [other Barcelona post](http://www.martinirwinphotography.com/myblog/2018/3/15/barcelona-by-day), I took my camera with me when I went to get a bite to eat in the evening. I think the last time I really did that was in Tokyo, so it was a little interesting to shoot in the dark again :)
+To compliment the [other Barcelona post]({% post_url 2018-3-15-barcelona-by-day %}), I took my camera with me when I went to get a bite to eat in the evening. I think the last time I really did that was in Tokyo, so it was a little interesting to shoot in the dark again :)
 
 ![IMG_3259.JPG](/assets/images/4b48c-img_3259.jpg)
 

@@ -16,7 +16,7 @@ Arguably the best thing about Europe is that there is a hugely diverse set of cu
 
 However, since coming back home, to the UK, it's easy to get into a state of mind whereby Europe being "just a few hours away" means that you never nudge yourself over the energy barrier and actually do something about it.
 
-On the topic of taking things for granted, comes "effort". Specifically, the effort that some people go to, in order to make things look nice. Themselves, their local area, the community. It all colours our impressions of a place so vividly, yet we rarely give it a second thought. Take the cherry blossom in the picture above; before I lived in Japan, where cherry blossom viewing is [practically a national sport](http://www.martinirwinphotography.com/myblog/?tag=hanami), I don't recall noticing cherry blossom trees. At all. 
+On the topic of taking things for granted, comes "effort". Specifically, the effort that some people go to, in order to make things look nice. Themselves, their local area, the community. It all colours our impressions of a place so vividly, yet we rarely give it a second thought. Take the cherry blossom in the picture above; before I lived in Japan, where cherry blossom viewing is [practically a national sport](/tags.html#hanami), I don't recall noticing cherry blossom trees. At all. 
 
 ![](/assets/images/07576-image-asset.jpeg)
 

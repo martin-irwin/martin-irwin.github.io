@@ -21,6 +21,6 @@ The strong, late-afternoon light casts fantastic shadows, but with high-rise bui
 
 The sky was a brilliant blue all-day long.
 
-I've made a slight change to the way in which my "subscribe" emails are handled. Subscribers will now be greeted with an email containing the thumbnail picture (i.e. the picture that links to this post via the [blog](http://www.martinirwinphotography.com/myblog) link), and the post will contain an excerpt (hopefully encouraging recipients to pay my site a visit). You can subscribe to the mailing list at the bottom of my [contact page](http://www.martinirwinphotography.com/contact/).
+I've made a slight change to the way in which my "subscribe" emails are handled. Subscribers will now be greeted with an email containing the thumbnail picture (i.e. the picture that links to this post via the [blog](/posts/) link), and the post will contain an excerpt (hopefully encouraging recipients to pay my site a visit). You can subscribe to the mailing list at the bottom of my [contact page](/info/).
 
 ![20140222-_DSC2691.jpg](/assets/images/7346e-20140222-_dsc2691.jpg)

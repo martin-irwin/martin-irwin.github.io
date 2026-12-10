@@ -14,13 +14,13 @@ tags:
   - "spring"
 ---
 
-This _hanami_ we've generally avoided the super-huge crowds for a couple of reasons. The first, is that we don't really like crowds. We can be swayed, though. The second reason, is that by the weekend the blossoms had passed their peak, unlike [last year](http://www.martinirwinphotography.com/myblog/2013/03/25/sakura-on-the-meguro-river).
+This _hanami_ we've generally avoided the super-huge crowds for a couple of reasons. The first, is that we don't really like crowds. We can be swayed, though. The second reason, is that by the weekend the blossoms had passed their peak, unlike [last year]({% post_url 2013-03-25-sakura-on-the-meguro-river %}).
 
 It was still nice to see some more blossoms, though I still attest that in hitting the backstreets you'll have more fun, unless you like playing sardines.
 
 In the photo above, you'll note the somewhat crazy blue around the edges of the frame, and in the background. This is because I set the camera to use tungsten white balance, to match the lanterns and tree in the foreground, which look normal. The natural colour of the fading sunlight has a completely different colour temperature, and though it's fixable, I rather like this effect - do you?
 
-I really noticed that my photos from this year's _hanami_ (and in general), are rather different to my photos from last year ([same place, here](http://www.martinirwinphotography.com/myblog/2013/03/25/sakura-on-the-meguro-river)). I think this probably reflects many things about me, and my photography. I'm not the same person today as yesterday, let alone last year. And with each passing day, I'm trying to find my own "way" of making images. 
+I really noticed that my photos from this year's _hanami_ (and in general), are rather different to my photos from last year ([same place, here]({% post_url 2013-03-25-sakura-on-the-meguro-river %})). I think this probably reflects many things about me, and my photography. I'm not the same person today as yesterday, let alone last year. And with each passing day, I'm trying to find my own "way" of making images. 
 
 Though _hanami_ (花見) is made up from "flower" and "see" - i.e. flower viewing - the truth of the matter is that blue tarpaulins (or simply 'tarp to any Brits reading this) are spread across the floor, and people have "picnics", often comprising copious amounts of booze. Don't get me wrong, I love a drink as much as the next guy, but we're going to be having our picnics in a week or two, once the weather's warmed up a little more and the crowds are no more.
 

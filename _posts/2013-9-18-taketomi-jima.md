@@ -14,7 +14,7 @@ tags:
   - "yaeyama"
 ---
 
-Sometimes the stars align in such a way, that one is convinced of fate. Staying on Taketomi-jima (_jima_ means _island_ in Japanese), was one of those moments. We've looked into visiting here long ago, but ruled it out when we decided to keep the budget low and just visit [Okinawa's main island](http://www.martinirwinphotography.com/myblog/2013/9/16/okinawa-honto-main-island-). The problem is, that on the main island, a hire car is pretty much a necessity. This means that it worked out cheaper to use ANA airmiles for a flight to nearby Ishigaki (more on that island later), and a 15 minute ferry trip to _Taketomi_ \- an island like no other in Japan (or the world, for that matter).
+Sometimes the stars align in such a way, that one is convinced of fate. Staying on Taketomi-jima (_jima_ means _island_ in Japanese), was one of those moments. We've looked into visiting here long ago, but ruled it out when we decided to keep the budget low and just visit [Okinawa's main island]({% post_url 2013-9-16-okinawa-honto-main-island %}). The problem is, that on the main island, a hire car is pretty much a necessity. This means that it worked out cheaper to use ANA airmiles for a flight to nearby Ishigaki (more on that island later), and a 15 minute ferry trip to _Taketomi_ \- an island like no other in Japan (or the world, for that matter).
 
 The drystone walls in _Taketomi_ are just over 150cm high, so I have no trouble snooping around. The island is a [raised coral atoll](http://en.wikipedia.org/wiki/Raised_coral_atoll), which explains its extremely flat topography.
 

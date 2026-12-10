@@ -10,7 +10,7 @@ tags:
   - "yellow"
 ---
 
-It's nice to still have oodles of daylight available after a [full day out](http://www.martinirwinphotography.com/myblog/2014/8/24/waddesdon-manor). Better still, the sun hangs low in the sky, which results in some nice shadows and interesting lighting.
+It's nice to still have oodles of daylight available after a [full day out]({% post_url 2014-8-24-waddesdon-manor %}). Better still, the sun hangs low in the sky, which results in some nice shadows and interesting lighting.
 
 This weekend is a "bank holiday" weekend in the UK. A bank holiday is a public holiday with no automatic right to time off, although banks close and the majority of the working population is granted time off work or extra pay for working on these days, depending on their contract. There are considerably fewer public holidays in the UK than Japan, but in the UK it is customary for most employees to use their entitled holiday, whereas in Japan many people simply give up their entitlement. The end result, is that people in the UK definitely have more time off, on average, than those working in Japan. I can't say that I miss that aspect of Japanese culture.
 

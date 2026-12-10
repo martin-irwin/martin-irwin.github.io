@@ -17,7 +17,7 @@ View fullsize
 
 ![](/assets/images/18033-image-asset.jpeg)
 
-I don't usually put photos from [my phone](http://www.martinirwinphotography.com/reviews/2014/1/5/htc-one) into the blog pages (though this may become more common, but more on that another time), but I really liked how the above image rendered.
+I don't usually put photos from [my phone]({% post_url 2014-01-05-htc-one %}) into the blog pages (though this may become more common, but more on that another time), but I really liked how the above image rendered.
 
 I then took out my camera, and got some "real" snaps, from our hotel window in Hamamatsucho.
 

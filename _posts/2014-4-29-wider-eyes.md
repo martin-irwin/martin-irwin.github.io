@@ -22,7 +22,7 @@ I'm planning on reviewing this lens in the near future, when time permits, but I
 
 ![](/assets/images/b7789-image-asset.jpeg)
 
-I chose to name this post "Wider-Eyes", as I had tried the L-mount version of this lens on my NEX-7 a while ago, with the resultant post "[Wide-Eyes](http://www.martinirwinphotography.com/myblog/wide-eyes)". With the larger sensor of the A7R, this lens has a _true_ super-wide field of view, as the sensor fills more of the image circle provided by the lens.
+I chose to name this post "Wider-Eyes", as I had tried the L-mount version of this lens on my NEX-7 a while ago, with the resultant post "Wide-Eyes". With the larger sensor of the A7R, this lens has a _true_ super-wide field of view, as the sensor fills more of the image circle provided by the lens.
 
 This is, apparently, something of a confusing topic, often termed as "full frame equivalence" – something of a pet-peeve of mine. There's no real reason to convert to full frame equivalence, as "full-frame" itself is a much smaller format than the confusingly named _medium format_ (yes, Large Format is larger still). But calling full-frame "35mm" (the size of film used in such cameras), only adds to the confusion... e.g. "what 35mm equivalent focal length is your 15mm lens on an APS-C sized camera?". The common answer is 22.5mm, but let me show my working.
 

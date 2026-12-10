@@ -15,7 +15,7 @@ tags:
 
 The aptly-named "Plum Hill" (_ume-gaoka_) was our destination this sunny weekend. Though the _ume_ is commonly translated as plum, it's actually a rather bitter _apricot_. Nevertheless, its now blossoming all around Tokyo.
 
-The plum blossom festival 「梅祭り」officially ended _last_ weekend, but after 3 years in Japan, we've learnt to ignore the "official dates" of festivals related to nature, and now use our own judgement. Cherry blossoms tend to have [a very accurate forecast](http://www.jnto.go.jp/sakura/eng/index.php), and their associated festivals are organised on very short notice. The plums blossom before the cherry trees, and this time of year is rather [topsy-turvy](http://www.martinirwinphotography.com/myblog/2014/2/4/snow-in-tokyo). Only a handful of the trees in Tokyo have reached full bloom, so if you're in Tokyo right now, this week is the ideal viewing time.
+The plum blossom festival 「梅祭り」officially ended _last_ weekend, but after 3 years in Japan, we've learnt to ignore the "official dates" of festivals related to nature, and now use our own judgement. Cherry blossoms tend to have [a very accurate forecast](http://www.jnto.go.jp/sakura/eng/index.php), and their associated festivals are organised on very short notice. The plums blossom before the cherry trees, and this time of year is rather [topsy-turvy]({% post_url 2014-2-4-snow-in-tokyo %}). Only a handful of the trees in Tokyo have reached full bloom, so if you're in Tokyo right now, this week is the ideal viewing time.
 
 ![](/assets/images/750b3-image-asset.jpeg)
 

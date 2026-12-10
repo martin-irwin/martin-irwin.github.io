@@ -10,7 +10,7 @@ tags:
   - "tokyo"
 ---
 
-Tokyo Skytree, written 東京スカイツリー and pronounced "Tōkyō Sukaitsurī" in Japanese, is 634m tall broadcasting tower in eastern Tokyo. I'd only ever looked at the structure either [from afar](http://www.martinirwinphotography.com/myblog/2013/9/24/goroawase), or from the very position pictured above, until now...
+Tokyo Skytree, written 東京スカイツリー and pronounced "Tōkyō Sukaitsurī" in Japanese, is 634m tall broadcasting tower in eastern Tokyo. I'd only ever looked at the structure either [from afar]({% post_url 2013-9-24-goroawase %}), or from the very position pictured above, until now...
 
 We went up Skytree during the 2-year anniversary of its completion... it really has gone quickly. Before going up, we were treated to an "Asahi beer" sponsored _Kabuki_ and Japanese drum performance. Both were fantastic.
 

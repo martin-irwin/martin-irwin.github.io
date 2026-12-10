@@ -17,7 +17,7 @@ tags:
   - "weather"
 ---
 
-> This is Part II of my two-part photo-journal related to a fieldwork trip in Fukui ([Part I](http://www.martinirwinphotography.com/myblog/2014/1/26/four-seasons-in-a-day)).
+> This is Part II of my two-part photo-journal related to a fieldwork trip in Fukui ([Part I]({% post_url 2014-1-26-four-seasons-in-a-day %})).
 
 Previously, I described our journey from central _Fukui_ towards the coast at _Cape Echizen_. It's not a popular tourist destination - there's not really "anything of interest" here. That's probably why I like the area so much. It's quite simply just a part of Japan far away from the neons, anime, and hustle-bustle of city life, or the pseudo theme-park of _geisha_, _temples_, and _sushi_.
 
@@ -27,7 +27,7 @@ Here's a map of the approximate route and its relation to Honshu:
 
 ![Screen Shot 2014-01-26 at 15.17.41.png](/assets/images/560dc-screenshot2014-01-26at15.17.41.png)
 
-When [I left you last](http://www.martinirwinphotography.com/myblog/2014/1/26/four-seasons-in-a-day), we were facing a rather long, narrow tunnel which passed straight through the mountain to the other side. Upon entering the tunnel, I had to check I had the headlights on - I couldn't really see anything at all, as it took a good minute or two for my eyes to adjust to the complete darkness. Popping out of the other side, we were in for a treat...
+When [I left you last]({% post_url 2014-1-26-four-seasons-in-a-day %}), we were facing a rather long, narrow tunnel which passed straight through the mountain to the other side. Upon entering the tunnel, I had to check I had the headlights on - I couldn't really see anything at all, as it took a good minute or two for my eyes to adjust to the complete darkness. Popping out of the other side, we were in for a treat...
 
 ![20140123-_DSC2445-2.jpg](/assets/images/35118-20140123-_dsc2445-2.jpg)
 

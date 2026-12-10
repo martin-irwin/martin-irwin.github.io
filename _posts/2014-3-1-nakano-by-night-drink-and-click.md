@@ -15,7 +15,7 @@ tags:
 
 Nakano is the next stop on the _JR Chuo Line_ from Shinjuku, on the western side of Tokyo. Some parts of Nakano are relatively modern, and somewhat spread out, but the most interesting area is the backstreets to the north of the station.
 
-> The photo from my [last post](http://www.martinirwinphotography.com/myblog/dis-connected) was taken on the platform at Nakano Station.
+> The photo from my last post was taken on the platform at Nakano Station.
 
 ![20140228-_DSC2736.jpg](/assets/images/c788f-20140228-_dsc2736.jpg)
 

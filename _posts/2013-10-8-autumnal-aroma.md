@@ -28,4 +28,4 @@ The smell really is sweet. Sweet as in _sweets_.  The abundance throughout Japa
 
 The Chinese character for _kinmokusei_ are: golden 「金」; tree「木」and rhinoceros 「犀」... yeah, I wasn't expecting that either. Tree and rhinoceros together produce the word meaning _osmanthus_, 木犀, but I have no idea why - I'll try to find out the meaning, as I love the mystery behind the characters. 
 
-Unfortunately, the [typhoon this week](http://www.martinirwinphotography.com/myblog/2013/10/16/not-on-schedule) blew all of the golden flowers away. I'll miss these sweet olive trees, but probably not as much as Charlotte.
+Unfortunately, the [typhoon this week]({% post_url 2013-10-16-not-on-schedule %}) blew all of the golden flowers away. I'll miss these sweet olive trees, but probably not as much as Charlotte.

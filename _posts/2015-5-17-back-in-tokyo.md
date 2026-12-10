@@ -15,7 +15,7 @@ tags:
 
 ![Hotel Life | A7R & Carl Zeiss Distagon 28mm F2.8 | 1/160s ISO100 28mm](/assets/images/9749e-image-asset.jpeg)
 
-I have returned to the UK from a frantic 7-day trip to Tsukuba, some 70km Northeast of Tokyo. I arrived in Tokyo on Sunday afternoon following a 12-hour flight from London, and fell asleep almost as soon as I entered my hotel room in [Shinjuku](http://www.martinirwinphotography.com/search?q=shinjuku). I woke up at about 5am due to jetlag, and decided to make the most of the glorious light outside.
+I have returned to the UK from a frantic 7-day trip to Tsukuba, some 70km Northeast of Tokyo. I arrived in Tokyo on Sunday afternoon following a 12-hour flight from London, and fell asleep almost as soon as I entered my hotel room in [Shinjuku](/search/). I woke up at about 5am due to jetlag, and decided to make the most of the glorious light outside.
 
 ![Morning Read | A7R & Carl Zeiss Distagon 28mm F2.8 | 1/100s ISO100 28mm](/assets/images/e9dc7-image-asset.jpeg)
 

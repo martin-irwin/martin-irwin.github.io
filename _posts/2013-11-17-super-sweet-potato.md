@@ -12,7 +12,7 @@ tags:
   - "tokyo"
 ---
 
-Quite a few people showed interest in my "[University Potato](http://www.martinirwinphotography.com/myblog/2013/11/5/university-potato-daigaku-imo-)" post, and I agreed that perhaps I didn't give this rather interesting and utterly delicious snack its proper [15 minutes](http://en.wikipedia.org/wiki/15_minutes_of_fame). So here we go. We went back... 
+Quite a few people showed interest in my "[University Potato]({% post_url 2013-11-5-university-potato-daigaku-imo %})" post, and I agreed that perhaps I didn't give this rather interesting and utterly delicious snack its proper [15 minutes](http://en.wikipedia.org/wiki/15_minutes_of_fame). So here we go. We went back... 
 
 We ventured back to _Ueno-okachimachi_ in the northeastern quarter of Tokyo, so I could take a few photos, and we could scoff a few potatoes. The proprietor was waiting behind the counter, in the usual unassuming manner associated with Japanese shop-keepers. When I snapped this photo, I believe he supposed that I may have just been taking photos of the area. His face lit up when we made a bee line for the shop entrance.
 

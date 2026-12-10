@@ -11,7 +11,7 @@ tags:
 
 _This is something I've been working on for many weeks, so it's about time I gave it a little plug;_ _**I'm now selling ultra-high resolution prints (300 ppi)**__**.**_
 
-Long-time readers will remember that I [had a selection of prints made back in February](http://www.martinirwinphotography.com/myblog/2014/2/8/prints), whilst I was over in Japan. Those prints were of very high quality, but I had little-to-no control over the final input, as it was an order-online type affair. 
+Long-time readers will remember that I [had a selection of prints made back in February]({% post_url 2014-2-8-prints %}), whilst I was over in Japan. Those prints were of very high quality, but I had little-to-no control over the final input, as it was an order-online type affair. 
 
 ![](/assets/images/047b9-image-asset.jpeg)
 

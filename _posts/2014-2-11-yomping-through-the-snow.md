@@ -14,13 +14,13 @@ tags:
 
 The now infamous _Honshu Blizzard of 2014_ was responsible for umpteen tonnes of snow dumped across Tokyo and regions beyond. We decided to lay low, and stay indoors (except when we went to get dinner). The following morning, we were greeted with a sky of brilliant blue, and a ground of bright white.
 
-One thing I remembered from [snowfalls past](http://www.martinirwinphotography.com/myblog/2013/01/14/what-a-difference-a-day-makes) - though it seems the media forgets that it's ever snowed in Tokyo - is that the Japanese really go above and beyond the clean-up effort. The streets are always pretty clean in Japan - something which is still surprising in Tokyo given its size, but people like to keep their surrounding area nice and tidy. I lost count of the number of people shovelling snow. This doesn't happen back home in the UK. In the UK, grit is deposited onto the road surfaces (a pointless effort, given such snowfall), and then people will complain when there's lots of snow and ice remaining. Others will be smug, in their off-road or SUV. In Japan, it's quite different...
+One thing I remembered from [snowfalls past]({% post_url 2013-01-14-what-a-difference-a-day-makes %}) - though it seems the media forgets that it's ever snowed in Tokyo - is that the Japanese really go above and beyond the clean-up effort. The streets are always pretty clean in Japan - something which is still surprising in Tokyo given its size, but people like to keep their surrounding area nice and tidy. I lost count of the number of people shovelling snow. This doesn't happen back home in the UK. In the UK, grit is deposited onto the road surfaces (a pointless effort, given such snowfall), and then people will complain when there's lots of snow and ice remaining. Others will be smug, in their off-road or SUV. In Japan, it's quite different...
 
 ![](/assets/images/41842-image-asset.jpeg)
 
 Looking up, we were greeted with glorious blues...
 
-We decided to go for a long walk. Wearing my arctic gear (but with a camera instead of [the gun](http://www.martinirwinphotography.com/about/)), it turned into a bit of a **yomp** through the snow. It was interesting how different the areas we frequent looked, under a cover of white.
+We decided to go for a long walk. Wearing my arctic gear (but with a camera instead of [the gun](/info/)), it turned into a bit of a **yomp** through the snow. It was interesting how different the areas we frequent looked, under a cover of white.
 
 > _**→　"Yomp"** is British [Royal Marines](http://en.wikipedia.org/wiki/Royal_Marines) [slang](http://en.wikipedia.org/wiki/Slang) describing a long-distance march carrying full kit._
 

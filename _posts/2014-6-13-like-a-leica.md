@@ -22,7 +22,7 @@ Moving on to lunch, these three chaps beat me inside the restaurant – one of m
 
 Originally from China, where it's called "_dan dan mein_" - with _mein_ sounding like mein in "chicken chow mein", this ramen noodle dish typically has a sesame sauce, with a bit of kick. It's simply divine!
 
-I wasn't the only thing eating! A few weeks ago, there was a 10-storey building here. I even took a photo ([3rd photo in this post](http://www.martinirwinphotography.com/myblog/2014/4/6/frozen-in-time)) of it, half eaten. I guess some of the University's budget needed spending....
+I wasn't the only thing eating! A few weeks ago, there was a 10-storey building here. I even took a photo ([3rd photo in this post]({% post_url 2014-4-6-frozen-in-time %})) of it, half eaten. I guess some of the University's budget needed spending....
 
 After lunch, I headed to Akihabara for a spot of shopping, and to meet a friend (a fellow [audio/photophile](http://ohm-image.net) - he takes fantastic product photography) for a few beers. The rain stopped, and intense sun shone through gaps in the clouds. The heat on the tarmac only increased the humidity, however.
 

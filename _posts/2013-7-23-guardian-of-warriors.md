@@ -16,7 +16,7 @@ tags:
 
 ## Kamakura Pt. 2 - Tsurugaoka Hachiman-gū
 
-Continuing our cycle-journey through Kamakura, we left the [bamboo forest](http://www.martinirwinphotography.com/myblog/2013/7/22/cant-see-the-wood-for-the-trees) and sped back to the centre of Kamakura, to visit the centre-piece of the small city - _Tsurugaoka Hachiman-gū._
+Continuing our cycle-journey through Kamakura, we left the [bamboo forest]({% post_url 2013-7-22-cant-see-the-wood-for-the-trees %}) and sped back to the centre of Kamakura, to visit the centre-piece of the small city - _Tsurugaoka Hachiman-gū._
 
 **Tsurugaoka Hachiman-gū** is the most important [Shinto shrine](http://en.wikipedia.org/wiki/Shinto_shrine) in the city of [Kamakura](http://en.wikipedia.org/wiki/Kamakura,_Kanagawa), [Kanagawa Prefecture](http://en.wikipedia.org/wiki/Kanagawa_Prefecture), [Japan](http://en.wikipedia.org/wiki/Japan). The shrine is at the geographical and cultural center of the city of Kamakura, which has largely grown around it and its 1.8 km approach. It is the venue of many of its most important festivals, and hosts two museums.
 

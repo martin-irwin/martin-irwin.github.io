@@ -35,7 +35,7 @@ View fullsize
 
 ![](/assets/images/68526-image-asset.jpeg)
 
-Remember the [_gingko_](http://www.martinirwinphotography.com/myblog/?tag=gingko)? How could you forget! Well, they're back - and it's such a brilliant green to see, even in the low contrast light of a rainy day.
+Remember the [_gingko_](/tags.html#gingko)? How could you forget! Well, they're back - and it's such a brilliant green to see, even in the low contrast light of a rainy day.
 
 View fullsize
 

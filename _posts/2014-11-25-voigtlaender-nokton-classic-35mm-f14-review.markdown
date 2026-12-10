@@ -72,7 +72,7 @@ This lens is fairly sharp. Sharp wide open in the centre, and very sharp when st
 
 ![](https://images.squarespace-cdn.com/content/v1/51a5fafae4b0643b1caaa8d3/1416054695289-NVOWOA2MMTI5NP6QVC5D/image-asset.jpeg)
 
-I bought this lens to use with my NEX-C3 APS-C digital camera. I subsequently enjoyed using the lens on my NEX-7 (also with APS-C sensor). Due to the [APS-C sensor only filling a fraction of the image circle](http://www.martinirwinphotography.com/myblog/2014/4/29/wider-eyes#full-frame-equivalence), the 35 mm lens gave an angle of view akin to a ~50mm lens on the Canon 5DmkII I’d always dreamed of owning. The fast f/1.4 aperture meant that I enjoyed using the lens at night, and also to give subjects more isolation due to the narrow depth of field.
+I bought this lens to use with my NEX-C3 APS-C digital camera. I subsequently enjoyed using the lens on my NEX-7 (also with APS-C sensor). Due to the [APS-C sensor only filling a fraction of the image circle]({% post_url 2014-4-29-wider-eyes %}#full-frame-equivalence), the 35 mm lens gave an angle of view akin to a ~50mm lens on the Canon 5DmkII I’d always dreamed of owning. The fast f/1.4 aperture meant that I enjoyed using the lens at night, and also to give subjects more isolation due to the narrow depth of field.
 
 ![](https://images.squarespace-cdn.com/content/v1/51a5fafae4b0643b1caaa8d3/1416054722434-AK04MZKEU4XRJ4EMNHOG/image-asset.jpeg)
 
@@ -80,7 +80,7 @@ One limiting factor I found, almost immediately, was that the lens (as with almo
 
 ![On NEX-7, packed inside my Billingham Hadley Pro&nbsp;(click photo for review)](https://images.squarespace-cdn.com/content/v1/51a5fafae4b0643b1caaa8d3/1415904976904-WZX02QLXFII0DI4QTWB0/image-asset.jpeg)
 
-On NEX-7, packed inside my [Billingham Hadley Pro](http://www.martinirwinphotography.com/reviews/2014/2/23/billingham-hadley-pro) (click photo for review)
+On NEX-7, packed inside my Billingham Hadley Pro (click photo for review)
 
 ![CV35F14-06983.jpg](https://images.squarespace-cdn.com/content/v1/51a5fafae4b0643b1caaa8d3/1416073144460-RLCZHL21GG9GQ62MLR8N/CV35F14-06983.jpg)
 

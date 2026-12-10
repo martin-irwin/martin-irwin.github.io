@@ -22,7 +22,7 @@ The path up (there are multiple) was nice and dry, with the odd patch of snow he
 
 The last time we were up there was the beginning of 2020, right at the beginning of the COVID-19 pandemic. 2 years later, not much has changed, but the time has flown.
 
-You can see a few more snow-photos from 2 years ago, [here](http://www.martinirwinphotography.com/myblog/the-white-forest?rq=kandel). There was much more snow, then, and as we drove up, my hands were warmer than they were yesterday, and thus I could take more photos!
+You can see a few more snow-photos from 2 years ago, here. There was much more snow, then, and as we drove up, my hands were warmer than they were yesterday, and thus I could take more photos!
 
 ![](/assets/images/25db3-20220219-dsc02659-ilce-7m3.jpg)
 

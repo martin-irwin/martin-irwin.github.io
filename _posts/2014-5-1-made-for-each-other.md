@@ -23,7 +23,7 @@ There are currently only two FE prime lenses, the superb 55/1,8 which I have had
 
 That is a mistake. For a 35mm lens, an aperture of f/2.8 on full frame generates around the same depth of field as a 24/1.8 lens on APS-C cameras. I used to have such a lens on my NEX-7, and ended up selling it only to fund the purchase of the (same field-of-view) RX1. The RX1 has a phenomenal 35/2 lens, but even this FE 35/2,8 is almost perfect wide-open. And closed down, it's a marvel.
 
-Further to its excellent optical performance, being a native lens, it has all EXIF data, AF, and is really very tiny. [Compared to the RX1, there's almost nothing in it](http://www.martinirwinphotography.com/reviews/a7r-vs-rx1) – but remember that the RX1 has a significant portion of its lens within the body. The FE 35/2,8 is a great little lens and I would recommend it in a heartbeat. I'm behind with my reviews, due to a rather busy month, but there's a draft in the works.
+Further to its excellent optical performance, being a native lens, it has all EXIF data, AF, and is really very tiny. [Compared to the RX1, there's almost nothing in it]({% post_url 2014-04-13-a7r-vs-rx1 %}) – but remember that the RX1 has a significant portion of its lens within the body. The FE 35/2,8 is a great little lens and I would recommend it in a heartbeat. I'm behind with my reviews, due to a rather busy month, but there's a draft in the works.
 
 As I was saying earlier, there's a lot of fun to be had in mounting all sorts of crazy optics in front of the excellent A7R sensor, but it really shines with native glass. Using lenses optimised for the platform, is a whole other, complete, experience.
 
@@ -37,7 +37,7 @@ Back into the narrow streets, I switched back to the 35mm lens for a wider field
 
 ![](/assets/images/c691f-image-asset.jpeg)
 
-The last few shots were taken in _Jiyugaoka._ We like the place very much, and frequently walk there. I've written about the place before; [here](http://www.martinirwinphotography.com/myblog/2013/6/9/an-afternoon-in-jiyugaoka), [here](http://www.martinirwinphotography.com/myblog/2013/12/16/a-walk-to-jiyugaoka), [here](http://www.martinirwinphotography.com/myblog/2014/2/2/the-photograph), and [here](http://www.martinirwinphotography.com/myblog/2014/2/3/a-jiyugaokan-jaunt), though a quick [search of tags](http://www.martinirwinphotography.com/myblog/2014/2/2/the-photograph) is faster to find places I've discussed. 
+The last few shots were taken in _Jiyugaoka._ We like the place very much, and frequently walk there. I've written about the place before; [here]({% post_url 2013-6-9-an-afternoon-in-jiyugaoka %}), [here]({% post_url 2013-12-16-a-walk-to-jiyugaoka %}), [here]({% post_url 2014-2-2-the-photograph %}), and [here]({% post_url 2014-2-3-a-jiyugaokan-jaunt %}), though a quick [search of tags]({% post_url 2014-2-2-the-photograph %}) is faster to find places I've discussed. 
 
 ![20140426-DSC00862-ILCE-7R.jpg](/assets/images/bd51f-20140426-dsc00862-ilce-7r.jpg)
 

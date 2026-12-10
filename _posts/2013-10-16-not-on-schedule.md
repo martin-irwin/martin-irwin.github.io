@@ -21,4 +21,4 @@ I'm not really in the market for a new camera, but I have always loved technolog
 
 But for now, I've still got a lot to learn about photography, and I've just reached the point where I no-longer need to think about **how** to _operate_ the cameras and rather **what I want to get out of them**.
 
-EDIT: I've since [expanded on](http://www.martinirwinphotography.com/reviews/2013/10/17/camera-musings-sony-a7r) some of the thoughts shared in this post, in the "Reviews/Gear" section.
+EDIT: I've since expanded on some of the thoughts shared in this post, in the "Reviews/Gear" section.

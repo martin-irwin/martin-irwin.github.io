@@ -13,7 +13,7 @@ tags:
   - "zeiss"
 ---
 
-It's slowly getting warmer. The days are getting longer. The sun was out, and so at lunchtime a visit to the Cambridge Botanical Gardens was in order ([again](http://www.martinirwinphotography.com/myblog/2015/2/10/cambridge-botanical-gardens)), and see how things have changed. I imagine visiting the CBG will become something of a common activity. There are many flowers and trees, and it's generally a very nice place to walk around during lunchtime.
+It's slowly getting warmer. The days are getting longer. The sun was out, and so at lunchtime a visit to the Cambridge Botanical Gardens was in order ([again]({% post_url 2015-2-10-cambridge-botanical-gardens %})), and see how things have changed. I imagine visiting the CBG will become something of a common activity. There are many flowers and trees, and it's generally a very nice place to walk around during lunchtime.
 
 ![](/assets/images/fa137-image-asset.png)
 
@@ -23,5 +23,5 @@ After what feels like an eternity of cloudy and rainy weather (though we've admi
 
 There's a striking building within the grounds; housing a café and the botanical research facility. I've not yet been to the café, but will definitely do so at some point. For coffee and cake, most likely.
 
-I was also lucky enough to stumble across an old friend, _bamboo (though nothing like the [vast forests of the stuff in Japan](http://www.martinirwinphotography.com/myblog/2013/7/22/cant-see-the-wood-for-the-trees))._
+I was also lucky enough to stumble across an old friend, _bamboo (though nothing like the [vast forests of the stuff in Japan]({% post_url 2013-7-22-cant-see-the-wood-for-the-trees %}))._
 

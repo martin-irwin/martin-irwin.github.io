@@ -9,7 +9,7 @@ tags:
   - "tokyo"
 ---
 
-I've shown photos from _Jiyugaoka_ [numerous times](http://www.martinirwinphotography.com/myblog/?tag=jiyugaoka). It's a lovely place in central Tokyo, and is definitely worth a visit.
+I've shown photos from _Jiyugaoka_ [numerous times](/tags.html#jiyugaoka). It's a lovely place in central Tokyo, and is definitely worth a visit.
 
 Once again, the weather was favourable this last weekend, and so we decided to check out this chic district, rather than deal with the crowds in Chinatown celebrating Chinese New Year.
 

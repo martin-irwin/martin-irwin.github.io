@@ -16,7 +16,7 @@ tags:
 
  
 
-After my [orange juice](http://www.martinirwinphotography.com/myblog/2013/6/8/oj) this morning, I headed to Shibuya to catch a train on the Tokyu Toyoko line. The train terminus has actually moved, now serving as a through-train to the Tokyo Metro Fukutoshin Line. Remarkable, really. Today, I wanted to find the quickest way from my usual exit, to the Toyoko Line, as when we tried the other week, we were going around downward spirals deeper into Shibuya's underground. Anyway, my aim today was to visit the popular and chic neighbourhood of _Jiyugaoka_.
+After my [orange juice]({% post_url 2013-6-8-oj %}) this morning, I headed to Shibuya to catch a train on the Tokyu Toyoko line. The train terminus has actually moved, now serving as a through-train to the Tokyo Metro Fukutoshin Line. Remarkable, really. Today, I wanted to find the quickest way from my usual exit, to the Toyoko Line, as when we tried the other week, we were going around downward spirals deeper into Shibuya's underground. Anyway, my aim today was to visit the popular and chic neighbourhood of _Jiyugaoka_.
 
 ![Note_20130608_235129_01.jpg](/assets/images/bec93-note_20130608_235129_01.jpg)
 
@@ -46,7 +46,7 @@ Anyway, I walked past an old fellow separating out the "good beans from the bad"
 
 Energised, I went back to the streets. I'd waited until the afternoon to avoid the strong midday sun, and to catch the favourable low-angled light. 
 
-I wanted to practice [what I preached](http://www.martinirwinphotography.com/myblog/2013/6/2/roadside), so I slowly drifted away from the busiest shopping areas and headed down the backstreets, passing more and more residential areas, and independent shops.
+I wanted to practice [what I preached]({% post_url 2013-6-2-roadside %}), so I slowly drifted away from the busiest shopping areas and headed down the backstreets, passing more and more residential areas, and independent shops.
 
  
 

@@ -13,7 +13,7 @@ tags:
 
 ![](/assets/images/619cb-image-asset.jpeg)
 
-In [Part 1](http://www.martinirwinphotography.com/myblog/2014/4/1/sakurajosui-pt-1), I took you for a brief tour around our residential area, focussed on the currently blooming cherry blossoms.
+In [Part 1]({% post_url 2014-4-1-sakurajosui-pt-1 %}), I took you for a brief tour around our residential area, focussed on the currently blooming cherry blossoms.
 
 ![](/assets/images/409e5-image-asset.jpeg)
 

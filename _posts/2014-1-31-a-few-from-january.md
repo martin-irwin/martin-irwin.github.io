@@ -19,7 +19,7 @@ I don't have a bike. As we originally intended to only stay for a year, we decid
 
 ![20140119-_DSC2347.jpg](/assets/images/ec2f5-20140119-_dsc2347.jpg)
 
-I hope that you've had a good start to 2014. It's Chinese New Year! Last year, [we embraced the crowds](http://www.martinirwinphotography.com/myblog/2013/02/12/gung-hay-fat-choy) in Yokohama's Chinatown. I'm not sure what we'll be doing this weekend.
+I hope that you've had a good start to 2014. It's Chinese New Year! Last year, [we embraced the crowds]({% post_url 2013-02-12-gung-hay-fat-choy %}) in Yokohama's Chinatown. I'm not sure what we'll be doing this weekend.
 
 ![20140119-_DSC2351.jpg](/assets/images/23e0f-20140119-_dsc2351.jpg)
 

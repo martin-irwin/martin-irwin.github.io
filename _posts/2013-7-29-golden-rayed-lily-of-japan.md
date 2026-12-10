@@ -15,7 +15,7 @@ tags:
   - "zeiss"
 ---
 
-This isn't the first time I've taken pictures of lilies, and it won't be the last. Usually, if I post [photos of lilies](http://www.martinirwinphotography.com/myblog/?tag=lilies), they'll be ones I've bought for Charlotte. Every now and then, we see wild lilies growing here in Japan, but we've never seen anything like this.
+This isn't the first time I've taken pictures of lilies, and it won't be the last. Usually, if I post [photos of lilies](/tags.html#lilies), they'll be ones I've bought for Charlotte. Every now and then, we see wild lilies growing here in Japan, but we've never seen anything like this.
 
 Ladies and Gentlemen, I give you the " **Golden rayed lily of Japan**
 

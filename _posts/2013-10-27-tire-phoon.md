@@ -27,6 +27,6 @@ Of note, I made a slight change to the way in which I operate my camera.  All o
 
 The change I've made is to have my camera always in manual focus mode, but with the AEL (Auto-Exposure Lock) button set to Autofocus (toggle/hold). This means that I can manually turn the focus ring, and fire off a shot... or I can have autofocus as the press of a button. A side effect of this setup is that if I take multiple shots of the same object, e.g. a car moving through the frame as it drives past me, the camera will not reset its focus position (and I will not have to worry about half-depressing the shutter). The result is that photographs can be fired off much faster, without hunting autofocus. It takes some getting used to, but it's been an enjoyable change so far.
 
-The internet is full of chatter regarding the upcoming Sony A7(R) cameras. I have [updated](http://www.martinirwinphotography.com/reviews/2013/10/17/camera-musings-sony-a7r#smoke) my "camera musings" page on the gear section of my website, with some recent thoughts on the matter.
+The internet is full of chatter regarding the upcoming Sony A7(R) cameras. I have updated my "camera musings" page on the gear section of my website, with some recent thoughts on the matter.
 
 The weather seems to have improved, and this marks the end to this tedious and tiresome tyranny of typhoons.

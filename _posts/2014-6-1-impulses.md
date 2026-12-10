@@ -19,7 +19,7 @@ When the weather's like this, I am glad I don't carry a huge DSLR around with me
 
 We decided to take a late afternoon walk through Yoyogi park, where the trees were very helpful in removing direct sunlight.
 
-We walked almost an identical route to the one we walked [here](http://www.martinirwinphotography.com/myblog/2014/2/11/yomping-through-the-snow) in February. It's hard to believe that just four months ago, we were in several inches of snow – now a distant memory! 
+We walked almost an identical route to the one we walked [here]({% post_url 2014-2-11-yomping-through-the-snow %}) in February. It's hard to believe that just four months ago, we were in several inches of snow – now a distant memory! 
 
 There's some interesting architecture around this area of Tokyo...
 

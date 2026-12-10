@@ -14,7 +14,7 @@ tags:
   - "zeiss"
 ---
 
-After 4 days back in the UK following on from my [visit to Amsterdam](http://www.martinirwinphotography.com/myblog/2015/4/14/good-morning-amsterdam), I was back at an airport. This time, I decided that being as I was on a work trip, alone, I could carry a bag of camera gear and it wouldn't get in the way of a holiday vibe. With my A7R and an assortment of focal lengths, I was ready to go.
+After 4 days back in the UK following on from my [visit to Amsterdam]({% post_url 2015-4-14-good-morning-amsterdam %}), I was back at an airport. This time, I decided that being as I was on a work trip, alone, I could carry a bag of camera gear and it wouldn't get in the way of a holiday vibe. With my A7R and an assortment of focal lengths, I was ready to go.
 
 Flight time to Vienna was around 2 hours, which is less than the time it takes to fly from Tokyo to Okinawa. Barely enough time to tuck in to the feast of a sandwich I was given, and make my way through some gin & tonic.
 
@@ -24,7 +24,7 @@ Anyway, I am often asked about processing, but that's something of a difficult q
 
 Why did I go to Vienna? For [EGU 2015](http://www.egu2015.eu) of course! What do you mean, you've never heard of the EGU?! It's the European Geophysical Union annual meeting at the Austria Center (above), in Vienna. I gave a very interesting talk (ho ho), attended even more interesting talks, and manned an exhibition booth for the week.
 
-The above photo is taken with the lovely little Voigtländer Super-Wide 15mm F4.5, a variant of which I first tested on my NEX-7 [almost exactly a year ago](http://www.martinirwinphotography.com/myblog/going-wide-in-ebisu). On a full-frame camera, this lens is wide. Due to the sensor glass of the A7R, and the short distance between the rear glass element and sensor glass, there are some issues with using this lens on this camera, but as you can see above, it's brilliant for black and white, and pretty nice with colour images, if you take some care composing (see below).
+The above photo is taken with the lovely little Voigtländer Super-Wide 15mm F4.5, a variant of which I first tested on my NEX-7 almost exactly a year ago. On a full-frame camera, this lens is wide. Due to the sensor glass of the A7R, and the short distance between the rear glass element and sensor glass, there are some issues with using this lens on this camera, but as you can see above, it's brilliant for black and white, and pretty nice with colour images, if you take some care composing (see below).
 
 As I said, I had a bag of lenses with me. One of these was the very nice Contax Yashica mount Zeiss Distagon T\* 28mm f2.8. This lens has very nice contrast, almost no distortion, and makes a nice change from 35mm.
 

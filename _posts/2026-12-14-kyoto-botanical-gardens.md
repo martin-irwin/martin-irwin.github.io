@@ -27,9 +27,6 @@ Kyoto is incredibly touristy, but most people are sticking to the shopping stree
 [Previously]({% post_url 2026-12-10-fall-26 %}), I mentioned that this 40mm Voigtlander lens, though fantastic, is a bit of a pain when it comes to one-handed operation. Thus, I had to get creative. Wearing a baby, holding an umbrella, and operating a two-handed camera setup felt like some kind of challenge from [The Krypton Factor](https://www.youtube.com/watch?v=zZoZE6A6N0c). But nevertheless, I managed it, and snapped a couple of shots of this grey heron feasting on worms, one after the other.
 
 ![A grey heron stalking across a lawn scattered with fallen leaves](/assets/images/7CR09607_ILCE-7CR_Japan_Autumn.jpg)
-
-![A grey heron bending low to pluck a worm from the grass](/assets/images/7CR09609_ILCE-7CR_Japan_Autumn.jpg)
-
 There was a bonsai exhibit, a couple of trees decorated for Christmas, and a path of _momiji_ that are illuminated at night—though most of their leaves had scattered across the floor like an autumnally themed carpet.
 
 ![A carved wooden fox post on a leaf-strewn woodland path](/assets/images/7CR09610_ILCE-7CR_Japan_Autumn.jpg)
@@ -39,9 +36,6 @@ There was a bonsai exhibit, a couple of trees decorated for Christmas, and a pat
 When we were leaving, I'm not sure if this was the same heron or another. I didn't ask, but they looked pretty similar. This one was hunting crabs or some such in a shallow pond.
 
 ![A grey heron standing among tall golden reeds at the edge of a pond](/assets/images/7CR09615_ILCE-7CR_Japan_Autumn_cropped.jpg)
-
-![A grey heron half-hidden in golden reeds](/assets/images/7CR09615_ILCE-7CR_Japan_Autumn.jpg)
-
 More photos to come from two days later, when the weather slightly improved.
 
 Final thought—I am writing this on the _shinkansen_ from Kyoto to Tokyo, with an Asahi beer and maximum comfort. This is how it is done.
